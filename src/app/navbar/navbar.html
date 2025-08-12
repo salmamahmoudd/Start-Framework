@@ -1,0 +1,30 @@
+<nav class="navbar fixed-top navbar-expand-lg" [class.p-4]="!isScrolling">
+    <div class="container">
+        <a routerlink="/" class="navbar-brand text-white text-uppercase fw-bold fs-2" routerLink="">Start Framework </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                <li class="nav-item me-3">
+                    <a class="nav-link text-white text-uppercase fw-bold mt-3 mt-md-0 px-2" style="width: fit-content;"
+                        routerLinkActive="active rounded-3" routerLink="/about">About</a>
+                </li>
+
+                <li class="nav-item me-3">
+                    <a class="nav-link text-white text-uppercase fw-bold mt-3 mt-md-0 px-2" style="width: fit-content;"
+                        routerLinkActive="active rounded-3" routerLink="/portfolio">Portfolio</a>
+                </li>
+
+                <li class="nav-item me-3">
+                    <a class="nav-link text-white text-uppercase fw-bold mt-3 mt-md-0 px-2" style="width: fit-content;"
+                        routerLinkActive="active rounded-3" routerLink="/contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>

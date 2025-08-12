@@ -1,0 +1,33 @@
+<section class="portfolio text-center mt-5 pt-5">
+  <div class="container">
+
+    <h1 class="fw-bold">PORTFOLIO COMPONENT</h1>
+
+    <div class="d-flex align-items-center justify-content-center my-3">
+      <div class="line mx-3"></div>
+      <i class="fa-solid fa-star"></i>
+      <div class="line mx-3"></div>
+    </div>
+
+    <div class="row g-3 mt-4">
+     @for (src of portfolioSrc; track $index) {
+       <div class="col-lg-4 col-md-6">
+        <div class="img-box position-relative">
+          <img [src]="src" class="w-100 rounded" alt="poert1">
+          <div class="overlay d-flex align-items-center justify-content-center" (click)="flag = false ; modelImg = src">
+            <i class="fa-solid fa-plus fa-6x text-white"></i>
+          </div>
+        </div>
+      </div>
+     }
+
+    </div>
+  </div>
+</section>
+
+<div 
+   (click)="hideModal($event.target, img)"
+   [class.d-none]="flag"
+   class="model position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-primary bg-opacity-25">
+   <img #img [src]="modelImg" alt="poert1" width="650" class="rounded-3">
+</div>

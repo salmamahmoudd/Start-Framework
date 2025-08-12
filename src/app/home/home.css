@@ -1,0 +1,13 @@
+.home {
+  background-color: #1ABC9C;
+  min-height: 98vh;
+}
+.avatar {
+  width: 250px;
+  border-radius: 50%;
+}
+.line {
+  width: 60px;
+  height: 4px;
+  background-color: white;
+}

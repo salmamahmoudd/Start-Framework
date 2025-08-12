@@ -1,0 +1,24 @@
+.contact {
+  color: white;
+  min-height: 98vh;
+  padding-top: 150px;
+}
+h1{
+  color: #2C3E50;
+}
+.contact .line {
+  width: 60px;
+  height: 4px;
+  background-color: #2C3E50;
+}
+.contact i {
+  color: #2C3E50;
+}
+label{
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+}
+.contact form .position-relative {
+  margin-bottom: 2rem; 
+}
